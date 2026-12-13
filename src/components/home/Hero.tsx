@@ -133,10 +133,10 @@ export function Hero() {
                 </Link>
               </Button>
               <Button asChild variant="outline" size="lg">
-                <Link href="/contact">
+                <a href="/Keo%20Mongkol%20Resume.pdf" download="Keo Mongkol Resume.pdf">
                   <Download className="h-4 w-4" />
                   Download CV
-                </Link>
+                </a>
               </Button>
             </motion.div>
           </div>

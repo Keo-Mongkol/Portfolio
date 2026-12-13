@@ -29,8 +29,7 @@ export function ProjectsClient() {
           All Projects
         </h1>
         <p className="text-muted-foreground max-w-lg">
-          A collection of projects I&apos;ve built — from full-stack web apps to
-          open-source tools and UI experiments.
+          A collection of full-stack web apps I&apos;ve built.
         </p>
       </motion.div>
 

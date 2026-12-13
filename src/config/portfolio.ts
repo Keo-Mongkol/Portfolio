@@ -10,7 +10,7 @@ export const portfolio = {
   initials: "KM",
   role: "Frontend Developer",
   location: "Phnom Penh, Cambodia",
-  bio: "I build clean, fast, and accessible web interfaces. Passionate about great UI, responsive design, and user experience. I love turning complex ideas into simple, intuitive interfaces.",
+  bio: "I build clean, fast, and accessible web interfaces. Passionate about great UI, responsive design, and user experience. I love simplifying complex ideas.",
   shortBio: "Frontend Developer based in Phnom Penh, building clean and performant web interfaces.",
   avatar: "/avatar.jpg", // Place your photo in /public/avatar.jpg
   available: true, // Set to false to hide "Available for work" badge
@@ -91,6 +91,18 @@ export const portfolio = {
       tech: ["HTML5", "CSS3", "JavaScript"],
       github: "https://github.com/Keo-Mongkol/Library-Management-System",
       live: "https://library-management-system-mongkol2.vercel.app",
+      category: "Web",
+      featured: true,
+    },
+    {
+      id: 3,
+      title: "Hotel Management System",
+      description:
+        "A web-based hotel management system for handling room bookings, guest check-ins, and room availability through a clean interface.",
+      image: "/projects/hotel-management-system.jpg",
+      tech: ["PHP", "MySQL", "HTML5", "CSS3", "JavaScript"],
+      github: "https://github.com/Keo-Mongkol/Hotel-Management-System",
+      live: "https://hotelsystem.great-site.net/index.php",
       category: "Web",
       featured: true,
     },
